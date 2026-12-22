@@ -1,2 +1,5 @@
-# ley-27831-alquileres
-Resumen práctico de la Ley 27.831 aplicada a alquileres y desalojos (Brocker)
+# Ley 27.831 y alquileres
+
+Resumen práctico de la Ley 27.831 (Inviolabilidad de la Propiedad Privada) aplicada a alquileres y desalojos, con ejemplos para la administración de Brocker Inmobiliaria.
+
+Página: https://etyco.github.io/ley-27831-alquileres/
